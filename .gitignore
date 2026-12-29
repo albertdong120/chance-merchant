@@ -1,0 +1,14 @@
+node_modules
+.next
+# your applications, reports and saved API keys
+/data
+# secrets: every .env file except the empty template
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.DS_Store
